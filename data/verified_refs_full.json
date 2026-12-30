@@ -1,0 +1,585 @@
+{
+  "crossref": {
+    "10.1090/jams/981": {
+      "doi": "10.1090/jams/981",
+      "authors": [
+        "Jonathan Bowden",
+        "Sebastian Hensel",
+        "Richard Webb"
+      ],
+      "year": 2021,
+      "title": "Quasi-morphisms on surface diffeomorphism groups",
+      "journal": "Journal of the American Mathematical Society",
+      "volume": "35",
+      "issue": "1",
+      "page": "211-231"
+    },
+    "10.5802/aif.3137": {
+      "doi": "10.5802/aif.3137",
+      "authors": [
+        "Suresh Eswarathasan",
+        "St\u00e9phane Nonnenmacher"
+      ],
+      "year": 2017,
+      "title": "Strong scarring of logarithmic quasimodes",
+      "journal": "Annales de l'Institut Fourier",
+      "volume": "67",
+      "issue": "6",
+      "page": "2307-2347"
+    },
+    "10.1007/s00220-025-05467-3": {
+      "doi": "10.1007/s00220-025-05467-3",
+      "authors": [
+        "Suresh Eswarathasan"
+      ],
+      "year": 2025,
+      "title": "Entropy of Logarithmic Modes",
+      "journal": "Communications in Mathematical Physics",
+      "volume": "406",
+      "issue": "12",
+      "page": ""
+    },
+    "10.1090/S0002-9939-01-05926-3": {
+      "doi": "10.1090/S0002-9939-01-05926-3",
+      "authors": [
+        "Oleg Kovrijkine"
+      ],
+      "year": 2001,
+      "title": "Some results related to the Logvinenko-Sereda theorem",
+      "journal": "Proceedings of the American Mathematical Society",
+      "volume": "129",
+      "issue": "10",
+      "page": "3037-3047"
+    },
+    "10.4171/JST/20": {
+      "doi": "10.4171/JST/20",
+      "authors": [
+        "Luc Miller"
+      ],
+      "year": 2012,
+      "title": "Resolvent conditions for the control of unitary groups and their approximations",
+      "journal": "Journal of Spectral Theory",
+      "volume": "2",
+      "issue": "1",
+      "page": "1-55"
+    },
+    "10.1090/gsm/138": {
+      "doi": "10.1090/gsm/138",
+      "authors": [
+        "Maciej Zworski"
+      ],
+      "year": 2012,
+      "title": "Semiclassical Analysis",
+      "journal": "Graduate Studies in Mathematics",
+      "volume": "",
+      "issue": "",
+      "page": ""
+    },
+    "10.4310/ACTA.2018.v220.n2.a3": {
+      "doi": "10.4310/ACTA.2018.v220.n2.a3",
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin"
+      ],
+      "year": 2018,
+      "title": "Semiclassical measures on hyperbolic surfaces have full support",
+      "journal": "Acta Mathematica",
+      "volume": "220",
+      "issue": "2",
+      "page": "297-339"
+    },
+    "10.1007/s00220-018-3115-y": {
+      "doi": "10.1007/s00220-018-3115-y",
+      "authors": [
+        "Dongmin Gang",
+        "Mauricio Romo",
+        "Masahito Yamazaki"
+      ],
+      "year": 2018,
+      "title": "All-Order Volume Conjecture for Closed 3-Manifolds from Complex Chern\u2013Simons Theory",
+      "journal": "Communications in Mathematical Physics",
+      "volume": "359",
+      "issue": "3",
+      "page": "915-936"
+    },
+    "10.4007/annals.2008.168.435": {
+      "doi": "10.4007/annals.2008.168.435",
+      "authors": [
+        "Nalini Anantharaman"
+      ],
+      "year": 2008,
+      "title": "Entropy and the localization of eigenfunctions",
+      "journal": "Annals of Mathematics",
+      "volume": "168",
+      "issue": "2",
+      "page": "435-475"
+    },
+    "10.1093/imrn/rnv050": {
+      "doi": "10.1093/imrn/rnv050",
+      "authors": [
+        "S. Brooks"
+      ],
+      "year": 2015,
+      "title": "Logarithmic-Scale Quasimodes that do not Equidistribute",
+      "journal": "International Mathematics Research Notices",
+      "volume": "",
+      "issue": "",
+      "page": ""
+    },
+    "10.2140/apde.2012.5.313": {
+      "doi": "10.2140/apde.2012.5.313",
+      "authors": [
+        "Nalini Anantharaman",
+        "Gabriel Rivi\u00e8re"
+      ],
+      "year": 2012,
+      "title": "Dispersion and controllability for the Schr\u00f6dinger equation on negatively curved manifolds",
+      "journal": "Analysis &amp; PDE",
+      "volume": "5",
+      "issue": "2",
+      "page": "313-338"
+    },
+    "10.1090/jams/979": {
+      "doi": "10.1090/jams/979",
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin",
+        "St\u00e9phane Nonnenmacher"
+      ],
+      "year": 2021,
+      "title": "Control of eigenfunctions on surfaces of variable curvature",
+      "journal": "Journal of the American Mathematical Society",
+      "volume": "35",
+      "issue": "2",
+      "page": "361-465"
+    },
+    "10.1090/s0002-9939-01-05926-3": {
+      "doi": "10.1090/s0002-9939-01-05926-3",
+      "authors": [
+        "Oleg Kovrijkine"
+      ],
+      "year": 2001,
+      "title": "Some results related to the Logvinenko-Sereda theorem",
+      "journal": "Proceedings of the American Mathematical Society",
+      "volume": "129",
+      "issue": "10",
+      "page": "3037-3047"
+    },
+    "10.4007/annals.2018.187.3.5": {
+      "doi": "10.4007/annals.2018.187.3.5",
+      "authors": [
+        "Jean Bourgain",
+        "Semyon Dyatlov"
+      ],
+      "year": 2018,
+      "title": "Spectral gaps without the pressure condition",
+      "journal": "Annals of Mathematics",
+      "volume": "187",
+      "issue": "3",
+      "page": "825-867"
+    },
+    "10.1007/s00039-016-0378-3": {
+      "doi": "10.1007/s00039-016-0378-3",
+      "authors": [
+        "Semyon Dyatlov",
+        "Joshua Zahl"
+      ],
+      "year": 2016,
+      "title": "Spectral gaps, additive energy, and a fractal uncertainty principle",
+      "journal": "Geometric and Functional Analysis",
+      "volume": "26",
+      "issue": "4",
+      "page": "1011-1094"
+    },
+    "10.4310/mrl.2018.v25.n6.a8": {
+      "doi": "10.4310/mrl.2018.v25.n6.a8",
+      "authors": [
+        "Long Jin"
+      ],
+      "year": 2018,
+      "title": "Control for Schr\u00f6dinger equation on hyperbolic surfaces",
+      "journal": "Mathematical Research Letters",
+      "volume": "25",
+      "issue": "6",
+      "page": "1865-1877"
+    }
+  },
+  "arxiv": {
+    "2102.13528v4": {
+      "authors": [
+        "Suresh Eswarathasan"
+      ],
+      "title": "Entropy of logarithmic modes",
+      "journal_ref": "",
+      "doi": "",
+      "summary": "Let $(M,g)$ be a compact, boundaryless, Riemannian manifold whose geodesic flow on its unit sphere bundle is Anosov. Consider the (semiclassical) Laplace-Beltrami operator on $M$. Let $\u03b5>0$. We study the semiclassical measures $\u03bc_{sc}$ of quasimodes spectrally supported in intervals of width $\u03b5\\frac{h}{|\\log h|}$, a critical-type regime when considering ``delocalization\". We derive a lower bound for the Kolmogorov-Sinai entropy of $\u03bc_{sc}$ that depends explicitly on $\u03b5$, in the spirit of that given by Ananthamaran-Koch-Nonnenmacher."
+    },
+    "math/0012186v1": {
+      "authors": [
+        "Oleg Kovrizhkin"
+      ],
+      "title": "Some results related to the Logvinenko-Sereda theorem",
+      "journal_ref": "",
+      "doi": "",
+      "summary": "We prove several results related to the theorem of Logvinenko and Sereda on determining sets for functions with Fourier transforms supported in an interval. We obtain a polynomial instead of exponential bound in this theorem, and we extend it to the case of functions with Fourier transforms supported in the union of a bounded number of intervals. The same results hold in all dimensions."
+    },
+    "2612.01971v1": {
+      "authors": [
+        "Cheng Zhang"
+      ],
+      "title": "Sharp logarithmic improvements for spectral projections",
+      "journal_ref": "",
+      "doi": "",
+      "summary": "We establish sharp $L^2\\to L^q$ bounds for spectral projections onto windows of width $1/\\log\u03bb$ on product manifolds, manifolds without conjugate points, and manifolds with Anosov geodesic flow. The proof combines microlocal decomposition and long-time wave kernel estimates with transverse determinant bounds derived from the product structure or Jacobi fields."
+    },
+    "2610.34287v1": {
+      "authors": [
+        "Jiayan Wu",
+        "Ting Zhang",
+        "Ruze Zhou"
+      ],
+      "title": "Robust Observability for Schr\u00f6dinger Equations with Singular Potentials on 2D Compact Hyperbolic Surfaces",
+      "journal_ref": "",
+      "doi": "",
+      "summary": "This paper investigates the robustness of quantum observability on compact hyperbolic surfaces subject to $L^q$ potential perturbations with $2<q\\leq \\infty$. Since $L^q$ regularity is strictly subcritical in dimension two, for every non-empty open set $\u03a9\\subset M$ and $T>0$, the solution of $(i\\partial_t+\u0394-V)u=0$ satisfies the space-time observability estimate $$ \\|u_0\\|_{L^2(M)}^2 \\leq C\\int_0^T \\|e^{-it(-\u0394+V)}u_0\\|_{L^2(\u03a9)}^2\\,dt. $$ A cornerstone of our analysis is Sogge's spectral cluster estimate, which allows us to obtain refined spectrally localized semiclassical Strichartz estimates a"
+    },
+    "1906.08923v2": {
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin",
+        "St\u00e9phane Nonnenmacher"
+      ],
+      "title": "Control of eigenfunctions on surfaces of variable curvature",
+      "journal_ref": "",
+      "doi": "10.1090/jams/979",
+      "summary": "We prove a microlocal lower bound on the mass of high energy eigenfunctions of the Laplacian on compact surfaces of negative curvature, and more generally on surfaces with Anosov geodesic flows. This implies controllability for the Schr\u00f6dinger equation by any nonempty open set, and shows that every semiclassical measure has full support. We also prove exponential energy decay for solutions to the damped wave equation on such surfaces, for any nontrivial damping coefficient. These results extend previous works [arXiv:1705.05019], [arXiv:1712.02692], which considered the setting of surfaces of c"
+    },
+    "1705.05019v3": {
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin"
+      ],
+      "title": "Semiclassical measures on hyperbolic surfaces have full support",
+      "journal_ref": "",
+      "doi": "10.4310/ACTA.2018.v220.n2.a3",
+      "summary": "We show that each limiting semiclassical measure obtained from a sequence of eigenfunctions of the Laplacian on a compact hyperbolic surface is supported on the entire cosphere bundle. The key new ingredient for the proof is the fractal uncertainty principle, first formulated in [arXiv:1504.06589] and proved for porous sets in [arXiv:1612.09040]."
+    }
+  },
+  "djn_cites_hits": [
+    {
+      "year": 2026,
+      "authors": "Elena Kim",
+      "title": "Characterizing the support of semiclassical measures for higher-dimensional cat maps",
+      "doi": "https://doi.org/10.2140/apde.2026.19.1965"
+    },
+    {
+      "year": 2026,
+      "authors": "Nicolas Burq, Pierre Germain, Massimo Sorella",
+      "title": "Trace and observability inequalities for Laplace eigenfunctions on the torus",
+      "doi": "https://doi.org/10.1017/fms.2026.10199"
+    },
+    {
+      "year": 2026,
+      "authors": "Shanlin Huang, Gengsheng Wang, Ming Wang",
+      "title": "Observability Inequality, Log-Type Hausdorff Content and Heat Equations",
+      "doi": "https://doi.org/10.1007/s00220-025-05529-6"
+    },
+    {
+      "year": 2026,
+      "authors": "Alain Kangabire",
+      "title": "Bounds on the fractal uncertainty exponent and a spectral gap",
+      "doi": "https://doi.org/10.4310/mrl.261206110211"
+    },
+    {
+      "year": 2026,
+      "authors": "Longben Wei, Zhiwen Duan, Hui Xu",
+      "title": "Uncertainty Principle and Geometric Condition for the Observability of Schr\u00f6dinger Equations",
+      "doi": "https://doi.org/10.1007/s00041-026-10235-5"
+    },
+    {
+      "year": 2026,
+      "authors": "Long Jin, An Zhang, Hong Zhang",
+      "title": "Quantitative FUP and spectral gap for quasi-Fuchsian group",
+      "doi": "https://doi.org/10.48550/arxiv.2601.19663"
+    },
+    {
+      "year": 2026,
+      "authors": "Gengsheng Wang",
+      "title": "Geometric Characteristics of Observable Regions",
+      "doi": "https://doi.org/10.1137/25m1800809"
+    },
+    {
+      "year": 2026,
+      "authors": "Peiwei Wu, Qian PENG",
+      "title": "Sharp logarithmic residuals and spectral-window exclusion for zero-entropy quantum limits on hyperbolic manifolds",
+      "doi": "https://doi.org/10.5281/zenodo.25671651"
+    },
+    {
+      "year": 2026,
+      "authors": "Xin Hua Fu, Yulin Gong, Yunlei Wang",
+      "title": "Observability and Semiclassical Control for Schr\u00f6dinger Equations on Non-compact Hyperbolic Surfaces",
+      "doi": "https://doi.org/10.48550/arxiv.2602.14316"
+    },
+    {
+      "year": 2025,
+      "authors": "Antoine Prouff",
+      "title": "Observability of the Schr\u00f6dinger equation with subquadratic confining potential in the Euclidean space",
+      "doi": "https://doi.org/10.2140/apde.2025.18.1147"
+    },
+    {
+      "year": 2025,
+      "authors": "K\u00e9vin Le Balc\u2019h, J\u00e9r\u00e9my Martin",
+      "title": "Quantitative propagation of smallness and spectral estimates for the Schr\u00f6dinger operator",
+      "doi": "https://doi.org/10.4171/jst/543"
+    },
+    {
+      "year": 2026,
+      "authors": "Alex Iosevich, Chamsol Park",
+      "title": "Uncertainty Principles, Spectral Localization, and Singular Schr\u00f6dinger Operators on Compact Manifolds",
+      "doi": "https://doi.org/10.48550/arxiv.2605.26264"
+    },
+    {
+      "year": 2026,
+      "authors": "Qian PENG, Peiwei Wu",
+      "title": "The half-Ruelle entropy bound on closed Anosov manifolds",
+      "doi": "https://doi.org/10.5281/zenodo.25679613"
+    },
+    {
+      "year": 2023,
+      "authors": "Baker, Simon, Tuomas Sahlsten",
+      "title": "Spectral gaps and Fourier dimension for self-conformal sets with overlaps",
+      "doi": "https://doi.org/10.48550/arxiv.2306.01389"
+    },
+    {
+      "year": 2022,
+      "authors": "Shanlin Huang, Gengsheng Wang, Ming Wang",
+      "title": "Observable Sets, Potentials and Schr\u00f6dinger Equations",
+      "doi": "https://doi.org/10.1007/s00220-022-04454-2"
+    },
+    {
+      "year": 2026,
+      "authors": "Julien Moy",
+      "title": "Spectral gap for Pollicott-Ruelle resonances on random coverings of Anosov surfaces",
+      "doi": "https://doi.org/10.48550/arxiv.2602.03726"
+    },
+    {
+      "year": 2026,
+      "authors": "Hui Xu",
+      "title": "Observability for Bessel-type Schr\u00f6dinger equations based on uncertainty principles",
+      "doi": "https://doi.org/10.3934/eect.2026054"
+    },
+    {
+      "year": 2026,
+      "authors": "Jiaqi Yu, Shanlin Huang",
+      "title": "Fractal Tur\u00e1n-Nazarov Inequality and Observability for Schr\u00f6dinger Equations",
+      "doi": "https://doi.org/10.1137/25m181605x"
+    },
+    {
+      "year": 2026,
+      "authors": "Julien Moy",
+      "title": "A long time Gutzwiller trace formula for perturbations of Schr\u00f6dinger operators near Anosov energy levels",
+      "doi": "https://doi.org/10.48550/arxiv.2610.09046"
+    },
+    {
+      "year": 2026,
+      "authors": "Qian PENG, Peiwei Wu",
+      "title": "A strict half-Ruelle entropy gap on closed Anosov surfaces",
+      "doi": "https://doi.org/10.5281/zenodo.25680540"
+    },
+    {
+      "year": 2025,
+      "authors": "Suresh Eswarathasan",
+      "title": "Entropy of Logarithmic Modes",
+      "doi": "https://doi.org/10.1007/s00220-025-05467-3"
+    },
+    {
+      "year": 2024,
+      "authors": "Lucas Vacossin",
+      "title": "Spectral gap for obstacle scattering in dimension 2",
+      "doi": "https://doi.org/10.2140/apde.2024.17.1019"
+    },
+    {
+      "year": 2025,
+      "authors": "Paul Alphonse, David Lafontaine",
+      "title": "Observability estimates for the Schr\u00f6dinger equation on the equilateral triangle",
+      "doi": "https://doi.org/10.48550/arxiv.2509.24642"
+    },
+    {
+      "year": 2024,
+      "authors": "Zhongkai Tao",
+      "title": "Spectral gap for surfaces of infinite volume with negative curvature",
+      "doi": "https://doi.org/10.48550/arxiv.2403.19550"
+    },
+    {
+      "year": 2024,
+      "authors": "Yulin Gong",
+      "title": "Spectral Distribution of Twisted Laplacian on Typical Hyperbolic Surfaces of High Genus",
+      "doi": "https://doi.org/10.1007/s00220-024-05027-1"
+    },
+    {
+      "year": 2025,
+      "authors": "Zhiqiang Wan, Heng Zhang",
+      "title": "Observable sets for Schr\u00f6dinger equations on combinatorial graphs",
+      "doi": "https://doi.org/10.48550/arxiv.2511.10358"
+    },
+    {
+      "year": 2022,
+      "authors": "Blake Keeler, Perry Kleinhenz",
+      "title": "Sharp Exponential Decay Rates for Anisotropically Damped Waves",
+      "doi": "https://doi.org/10.1007/s00023-022-01242-5"
+    },
+    {
+      "year": 2025,
+      "authors": "Longben Wei",
+      "title": "On the exact observability of Schr\u00f6dinger equations associated with Laguerre operators",
+      "doi": "https://doi.org/10.3934/eect.2025063"
+    },
+    {
+      "year": 2024,
+      "authors": "Cyril Letrouit",
+      "title": "Exact observability properties of subelliptic wave and Schr\u00f6dinger equations",
+      "doi": "https://doi.org/10.5802/tsg.373"
+    },
+    {
+      "year": 2024,
+      "authors": "Yulin Gong",
+      "title": "The spectral concentration for damped waves on compact Anosov manifolds",
+      "doi": "https://doi.org/10.48550/arxiv.2411.02929"
+    },
+    {
+      "year": 2021,
+      "authors": "Cyril Letrouit",
+      "title": "Exact observability properties of subelliptic wave and Schr{\u00f6}dinger equations",
+      "doi": "https://doi.org/10.48550/arxiv.2101.05489"
+    },
+    {
+      "year": 2021,
+      "authors": "Cyril Letrouit",
+      "title": "Subelliptic equations : control, singularities and spectral theory",
+      "doi": "https://doi.org/10.70675/42062090zc5cdz4ffdz81afzb8f324b3680e"
+    },
+    {
+      "year": 2024,
+      "authors": "Vogel, Martin",
+      "title": "Disordered semiclassical pseudo-differential operators: Spectral asymptotics, statistics and eigenvector (de-)localization",
+      "doi": null
+    },
+    {
+      "year": 2025,
+      "authors": "Marc Rouveyrol",
+      "title": "Control, observability and non-concentration phenomena for the heat and wave equations in geometric settings",
+      "doi": "https://doi.org/10.70675/017f2c7fz8408z40daz977czac1eb72bc0d3"
+    },
+    {
+      "year": 2026,
+      "authors": "Ze Li",
+      "title": "Hausdorff type Time-Trace Observability for Airy Equations on the Line and Point Observability on the Torus",
+      "doi": "https://doi.org/10.48550/arxiv.2607.24076"
+    },
+    {
+      "year": 2026,
+      "authors": "Wei Qu, Zhiwen Duan",
+      "title": "Observability and controllability for the Schr\u00f6dinger equation on polyhedra",
+      "doi": "https://doi.org/10.48550/arxiv.2609.10096"
+    },
+    {
+      "year": 2026,
+      "authors": "Elena Kim",
+      "title": "The Support of Semiclassical Measures in Higher Dimensions",
+      "doi": null
+    },
+    {
+      "year": 2026,
+      "authors": "Travis Cunningham",
+      "title": "Microlocal analysis and spectral gap for complex hyperbolic manifolds",
+      "doi": "https://doi.org/10.48550/arxiv.2609.28853"
+    },
+    {
+      "year": 2026,
+      "authors": "Lauri Ylinen",
+      "title": "Uniqueness and nonuniqueness in the disjoint data inverse problem: a sharp spectral threshold",
+      "doi": "https://doi.org/10.48550/arxiv.2610.00871"
+    },
+    {
+      "year": 2026,
+      "authors": "Jiayan Wu, Ting Zhang, Ruze Zhou",
+      "title": "Robust Observability for Schr\u00f6dinger Equations with Singular Potentials on 2D Compact Hyperbolic Surfaces",
+      "doi": "https://doi.org/10.48550/arxiv.2610.34287"
+    },
+    {
+      "year": 2026,
+      "authors": "Peiwei Wu, Qian PENG",
+      "title": "The half-Ruelle entropy dichotomy for conservative Anosov flows in dimension three",
+      "doi": "https://doi.org/10.5281/zenodo.25681558"
+    }
+  ],
+  "arxiv_priority": {
+    "all:\"observability\" AND all:\"Anosov\" AND (all:\"spectral\" OR all:\"logarithmic\")": [
+      {
+        "id": "2601.12058v2",
+        "authors": [
+          "David dos Santos Ferreira",
+          "Benjamin Florentin"
+        ],
+        "title": "Magnetic spectral inverse problems on compact Anosov manifolds"
+      },
+      {
+        "id": "math/0405278v2",
+        "authors": [
+          "Sebastien Gouezel",
+          "Carlangelo Liverani"
+        ],
+        "title": "Banach spaces adapted to Anosov systems"
+      },
+      {
+        "id": "1712.03103v4",
+        "authors": [
+          "Luchezar Stoyanov"
+        ],
+        "title": "Spectral properties of Ruelle transfer operators for regular Gibbs measures and decay of correlations for contact Anosov flows"
+      },
+      {
+        "id": "1301.6855v9",
+        "authors": [
+          "Luchezar Stoyanov"
+        ],
+        "title": "Ruelle transfer operators for contact Anosov flows and decay of correlations"
+      },
+      {
+        "id": "2501.02537v11",
+        "authors": [
+          "Luchezar Stoyanov"
+        ],
+        "title": "Gibbs measures for contact Anosov flows are all exponentially mixing"
+      },
+      {
+        "id": "1605.02883v1",
+        "authors": [
+          "Julia Slipantschuk",
+          "Oscar F. Bandtlow",
+          "Wolfram Just"
+        ],
+        "title": "Complete spectral data for analytic Anosov maps of the torus"
+      },
+      {
+        "id": "1206.0282v2",
+        "authors": [
+          "Fr\u00e9d\u00e9ric Faure",
+          "Masato Tsujii"
+        ],
+        "title": "Prequantum transfer operator for symplectic Anosov diffeomorphism"
+      },
+      {
+        "id": "2006.10420v4",
+        "authors": [
+          "Hyungryul Baik",
+          "Inhyeok Choi",
+          "Dongryul M. Kim"
+        ],
+        "title": "Topological entropy of pseudo-Anosov maps from a typical Thurston's construction"
+      }
+    ],
+    "all:\"full support\" AND all:\"logarithmic\" AND (all:\"Anosov\" OR all:\"hyperbolic\")": [],
+    "all:\"spectral window\" AND all:\"Anosov\"": []
+  }
+}

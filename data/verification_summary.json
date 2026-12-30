@@ -1,0 +1,110 @@
+{
+  "test1_recentering_count": 135,
+  "test1_max_factor_err": 3.885780586188048e-16,
+  "test1_max_mult_ratio": 2.0217040258306342,
+  "test1_min_far_ratio": 2.0,
+  "test2_plancherel_count": 24,
+  "test2_min_avg_over_eps": 10.099212038911505,
+  "test3_gaussian_conv_err": 1.6653345369377348e-16,
+  "test3_smoothing_slopes": {
+    "0.0": 0.9999922916669096,
+    "0.125": 0.7506125161949553,
+    "0.25": 0.49926484109576624
+  },
+  "test4_weighted_interp_count": 60,
+  "test4_min_Q0": 0.5488162741538168,
+  "test4_max_rem_ratio": 0.9384215277627704,
+  "test5_circle_n_max": 40,
+  "test5_max_fourier_diff": 3.885780586188048e-16,
+  "test5_max_quad_diff": 1.609823385706477e-15,
+  "test5_max_sym_err": 1.532107773982716e-14,
+  "test5_first_values": [
+    {
+      "n": 0,
+      "c_n_rational": "0/1",
+      "Q_n_0": 0.5,
+      "tight_bound": 0.5,
+      "simple_bound": 0.5,
+      "fourier_diff": 0.0,
+      "quad_diff": 0.0
+    },
+    {
+      "n": 1,
+      "c_n_rational": "1/1",
+      "Q_n_0": 0.1816901138162093,
+      "tight_bound": 0.5,
+      "simple_bound": 0.75,
+      "fourier_diff": 0.0,
+      "quad_diff": 1.609823385706477e-15
+    },
+    {
+      "n": 2,
+      "c_n_rational": "4/3",
+      "Q_n_0": 0.07558681842161247,
+      "tight_bound": 0.3333333333333333,
+      "simple_bound": 0.625,
+      "fourier_diff": 5.551115123125783e-17,
+      "quad_diff": 1.3461454173580023e-15
+    },
+    {
+      "n": 3,
+      "c_n_rational": "22/15",
+      "Q_n_0": 0.03314550026377372,
+      "tight_bound": 0.2,
+      "simple_bound": 0.4375,
+      "fourier_diff": 0.0,
+      "quad_diff": 9.08995101411847e-16
+    },
+    {
+      "n": 4,
+      "c_n_rational": "32/21",
+      "Q_n_0": 0.014956363910414217,
+      "tight_bound": 0.11428571428571428,
+      "simple_bound": 0.28125,
+      "fourier_diff": 5.551115123125783e-17,
+      "quad_diff": 5.464378949326942e-16
+    },
+    {
+      "n": 5,
+      "c_n_rational": "488/315",
+      "Q_n_0": 0.0068723033089210794,
+      "tight_bound": 0.06349206349206349,
+      "simple_bound": 0.171875,
+      "fourier_diff": 5.551115123125783e-17,
+      "quad_diff": 2.1423834928313568e-16
+    }
+  ],
+  "test5_last_values": [
+    {
+      "n": 38,
+      "c_n_rational": "916049104235828992841873358848/583174972216520118520259858775",
+      "Q_n_0": 3.2568392427378967e-13,
+      "tight_bound": 1.9940014179955833e-11,
+      "simple_bound": 1.4006218407303095e-10,
+      "fourier_diff": 0.0,
+      "quad_diff": 8.043169583357048e-18
+    },
+    {
+      "n": 39,
+      "c_n_rational": "10076540146597441354750719164416/6414924694381721303722858446525",
+      "Q_n_0": 1.6081580511695392e-13,
+      "tight_bound": 1.009948770153607e-11,
+      "simple_bound": 7.185008144006133e-11,
+      "fourier_diff": 1.1102230246251565e-16,
+      "quad_diff": 1.6327414130588984e-17
+    },
+    {
+      "n": 40,
+      "c_n_rational": "2773681782513336034604255019008/1765780665004027815310473230925",
+      "Q_n_0": 7.943645741192995e-14,
+      "tight_bound": 5.1136646590056055e-12,
+      "simple_bound": 3.6834535421803594e-11,
+      "fourier_diff": 2.7755575615628914e-16,
+      "quad_diff": 9.17433967616167e-18
+    }
+  ],
+  "figures": [
+    "fig1_circle_interpolation_loss.pdf",
+    "fig2_window_observability_scales.pdf"
+  ]
+}
